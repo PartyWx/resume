@@ -31,12 +31,13 @@
 }
 
 /* Hidden Rules Start *******************/
-/*  Hides the film job notes */
-.film .jobNote {
+/*  Hides all job notes (descriptions) to save space */
+.jobNote {
     display: none;
 }
 /*  Hides non featured productions */
 table.hocusPocus2
+,table.blackPanther2
 ,table.mothership
 ,table.warriors 
     {
@@ -215,11 +216,11 @@ p.jobNote {
     margin-right: 0;
 }
 
-.touring h3 {
+.touring h3, .regional h3 {
     font-size: 1.4em;
 }
 
-.events,.film h2 {
+.regional h2, .events h2, .film h2 {
     padding-top: 1%;
 }
 
@@ -242,6 +243,16 @@ p.jobNote {
     text-align: right; 
     padding-right: 4%;
     margin-top: -2.5%;
+}
+
+/* professional affiliations under name block */
+#affiliations {
+    text-align: right;
+    padding-right: 4%;
+    padding-top: .5%;
+    font-size: 95%;
+    letter-spacing: .05em;
+    text-transform: uppercase;
 }
 
 #rightSkills {
